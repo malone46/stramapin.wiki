@@ -3,8 +3,8 @@ This wiki will cover the operation of Stramatel HL1 desks as well as the softwar
 
 ⚠️ **Currently only Raspberry Pi has been verified using Stramatel HL1** ⚠️
 
-1. ["What is the goal of Stramapin ?"](#what-is-the-goal-of-stramapin-?)
-2. ["How does it work ?"](#how-does-it-work-?)
+1. [What is the goal of Stramapin ?](#what-is-the-goal-of-stramapin-?)
+2. [How does it work ?](#how-does-it-work-?)
 3. [How to use it ?](how-to-use-it-?)
 
 ## [What is the goal of Stramapin ?]
