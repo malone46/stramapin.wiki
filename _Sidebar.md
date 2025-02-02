@@ -1,0 +1,1 @@
+<img src="https://github.com/user-attachments/assets/169aec78-7ef7-45b8-94d9-e133ab4d29ae" alt="Stramapin" width="112.5" height="225">
